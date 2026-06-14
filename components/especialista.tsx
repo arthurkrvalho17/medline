@@ -27,8 +27,8 @@ export default function Especialista() {
         <div className="relative mx-auto w-full max-w-[320px] aspect-[9/16] rounded-xl overflow-hidden border border-[var(--line)] shadow-sm bg-black">
           <video
             ref={ref}
-            src="/media/medline-especialista.mp4"
-            poster="/media/poster.jpg"
+            src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/media/medline-especialista.mp4`}
+            poster={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/media/poster.jpg`}
             controls={playing}
             playsInline
             preload="metadata"
